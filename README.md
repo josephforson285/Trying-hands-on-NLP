@@ -1,38 +1,12 @@
-# NLP Classification with PySpark MLlib
+# Hands-on NLP: sentiment, classification and topic modelling
 
-This project applies **Natural Language Processing (NLP)** and **machine learning** using **PySpark MLlib** to predict whether a Kickstarter project will be **successful or failed** based on its text description.
+Learning projects in **natural language processing (NLP)**: teaching a computer to work with text. They cover three common tasks, using scikit-learn and PySpark.
 
----
+| Notebook | Question | Method |
+|---|---|---|
+| [1. Airline tweet sentiment](notebooks/01_airline_tweet_sentiment.ipynb) | Is a tweet positive, neutral or negative? | TF-IDF + logistic regression (scikit-learn) |
+| [2. Kickstarter classification](notebooks/02_kickstarter_classification_pyspark.ipynb) | Can a project's short description predict whether it gets funded? | Three text representations, eight classifiers (PySpark) |
+| [3. Topic modelling: small example](notebooks/03_topic_modelling_toy_example_pyspark.ipynb) | How does topic modelling work, step by step? | LDA on six short sentences, then recipes (PySpark) |
+| [4. Topic modelling: recipes](notebooks/04_topic_modelling_recipes_pyspark.ipynb) | What themes appear in Christmas recipes? | LDA, including choosing the number of topics (PySpark) |
 
-## Overview
-- Clean and preprocess raw text data
-- Tokenize and remove stopwords
-- Convert text into numerical features
-- Train and evaluate multiple classifiers
-- Compare different text vectorization methods
-
----
-
-## Dataset
-- **Source**: Kaggle – Kickstarter NLP Dataset  
-- **Text**: Project blurb  
-- **Target**: `successful` vs `failed`
-
----
-
-## Methods
-- **Text Processing**: RegexTokenizer, StopWordsRemover
-- **Feature Engineering**:
-  - HashingTF
-  - TF-IDF
-  - Word2Vec
-- **Models**:
-  - Logistic Regression
-  - Naive Bayes
-  - Decision Tree
-  - Random Forest
-  - SVM
-  - Neural Network
-- **Workflow**: Spark ML Pipelines + Cross-Validation
-
- 
+Notebook 1 is my own project. Notebooks 2 to 4 work through guided course material.
