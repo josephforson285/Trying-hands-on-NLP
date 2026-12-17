@@ -37,3 +37,30 @@ The best saved accuracy with hashed word counts is 64.2%, shared by logistic reg
 ### 3 and 4. Topic modelling
 
 LDA found four topics in 1,429 recipe descriptions, but they are not clearly distinct: *christmas* and *recipe* each appear in two of them. Short descriptions that share a theme give the model little to separate.
+
+## Limitations
+
+- The Kickstarter notebook's saved outputs come from more than one computer, including the results table, so its numbers may not match a fresh run.
+- The perplexity calculation in notebook 3 was corrected after the last run, so that cell has no saved plot. Notebook 4 contains the same step.
+- The sentiment model treats text as separate words and word pairs, so it misses context. A pretrained language model such as BERT would be a natural next step.
+
+## Running the notebooks
+
+PySpark also needs Java installed.
+
+```bash
+git clone https://github.com/josephforson285/Trying-hands-on-NLP.git
+cd Trying-hands-on-NLP
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+mkdir Datasets
+jupyter notebook
+```
+
+The datasets are not included. Download them into `Datasets/` with these names:
+
+| File | Source |
+|---|---|
+| `Tweets.csv` | [Twitter US Airline Sentiment](https://www.kaggle.com/datasets/crowdflower/twitter-airline-sentiment) on Kaggle |
+| `kickstarter.csv` | [Kickstarter NLP](https://www.kaggle.com/oscarvilla/kickstarter-nlp) on Kaggle |
+| `recipes.json` | About 1,600 Christmas recipes from BBC Good Food; see the dataset section of notebook 4 |
