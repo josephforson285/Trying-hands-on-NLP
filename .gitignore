@@ -1,0 +1,8 @@
+# datasets are downloaded separately
+Datasets/
+
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+spark-warehouse/
